@@ -3,9 +3,9 @@
 Solutions in Python. Adding one problem per day.  
 For problems with multiple solutions, the file contains both the first attempt and the optimized version.
 
-![Solved](https://img.shields.io/badge/Solved-111-blue)
-![Easy](https://img.shields.io/badge/Easy-76-green)
-![Medium](https://img.shields.io/badge/Medium-33-orange)
+![Solved](https://img.shields.io/badge/Solved-118-blue)
+![Easy](https://img.shields.io/badge/Easy-80-green)
+![Medium](https://img.shields.io/badge/Medium-36-orange)
 ![Hard](https://img.shields.io/badge/Hard-2-red)
 
 ## Progress
@@ -47,6 +47,9 @@ For problems with multiple solutions, the file contains both the first attempt a
 | 40 | Combination Sum II | Medium | Arrays / Backtracking | [py](medium/040_combination_sum_ii.py) |
 | 43 | Multiply Strings | Medium | Math / Strings | [py](medium/043_multiply_strings.py) |
 | 45 | Jump Game II | Medium | Arrays / Greedy | [py](medium/045_jump_game_ii.py) |
+| 46 | Permutations | Medium | Arrays / Backtracking | [py](medium/046_permutations.py) |
+| 47 | Permutations II | Medium | Arrays / Backtracking | [py](medium/047_permutations_ii.py) |
+| 48 | Rotate Image | Medium | Arrays / Matrix | [py](medium/048_rotate_image.py) |
 | 53 | Maximum Subarray | Medium | Arrays / Dynamic Programming | [py](medium/053_maximum_subarray.py) |
 | 58 | Length of Last Word | Easy | Strings | [py](easy/058_length_of_last_word.py) |
 | 66 | Plus One | Easy | Arrays | [py](easy/066_plus_one.py) |
@@ -108,6 +111,10 @@ For problems with multiple solutions, the file contains both the first attempt a
 | 278 | First Bad Version | Easy | Arrays / Binary Search | [py](easy/278_first_bad_version.py) |
 | 283 | Move Zeroes | Easy | Arrays / Two Pointers | [py](easy/283_move_zeroes.py) |
 | 290 | Word Pattern | Easy | Strings / Hash Map | [py](easy/290_word_pattern.py) |
+| 292 | Nim Game | Easy | Math / Brainteaser | [py](easy/292_nim_game.py) |
+| 303 | Range Sum Query - Immutable | Easy | Design / Prefix Sum | [py](easy/303_range_sum_query_immutable.py) |
+| 326 | Power of Three | Easy | Math | [py](easy/326_power_of_three.py) |
+| 338 | Counting Bits | Easy | Dynamic Programming / Bit Manipulation | [py](easy/338_counting_bits.py) |
 | 560 | Subarray Sum Equals K | Medium | Arrays / Hash Map | [py](medium/560_subarray_sum_equals_k.py) |
 | 564 | Find the Closest Palindrome | Hard | Math / Strings | [py](hard/564_find_the_closest_palindrome.py) |
 | 704 | Binary Search | Easy | Arrays / Binary Search | [py](easy/704_binary_search.py) |
@@ -187,6 +194,10 @@ leetcode/
 │   ├── 278_first_bad_version.py
 │   ├── 283_move_zeroes.py
 │   ├── 290_word_pattern.py
+│   ├── 292_nim_game.py
+│   ├── 303_range_sum_query_immutable.py
+│   ├── 326_power_of_three.py
+│   ├── 338_counting_bits.py
 │   ├── 704_binary_search.py
 │   ├── 744_find_smallest_letter.py
 │   ├── 746_min_cost_climbing_stairs.py
@@ -217,6 +228,9 @@ leetcode/
 │   ├── 040_combination_sum_ii.py
 │   ├── 043_multiply_strings.py
 │   ├── 045_jump_game_ii.py
+│   ├── 046_permutations.py
+│   ├── 047_permutations_ii.py
+│   ├── 048_rotate_image.py
 │   ├── 053_maximum_subarray.py
 │   ├── 122_best_time_to_buy_and_sell_stock_ii.py
 │   ├── 146_lru_cache.py
