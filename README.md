@@ -3,8 +3,8 @@
 Solutions in Python. Adding one problem per day.  
 For problems with multiple solutions, the file contains both the first attempt and the optimized version.
 
-![Solved](https://img.shields.io/badge/Solved-118-blue)
-![Easy](https://img.shields.io/badge/Easy-80-green)
+![Solved](https://img.shields.io/badge/Solved-120-blue)
+![Easy](https://img.shields.io/badge/Easy-82-green)
 ![Medium](https://img.shields.io/badge/Medium-36-orange)
 ![Hard](https://img.shields.io/badge/Hard-2-red)
 
@@ -115,6 +115,8 @@ For problems with multiple solutions, the file contains both the first attempt a
 | 303 | Range Sum Query - Immutable | Easy | Design / Prefix Sum | [py](easy/303_range_sum_query_immutable.py) |
 | 326 | Power of Three | Easy | Math | [py](easy/326_power_of_three.py) |
 | 338 | Counting Bits | Easy | Dynamic Programming / Bit Manipulation | [py](easy/338_counting_bits.py) |
+| 342 | Power of Four | Easy | Math / Bit Manipulation | [py](easy/342_power_of_four.py) |
+| 344 | Reverse String | Easy | Strings / Two Pointers | [py](easy/344_reverse_string.py) |
 | 560 | Subarray Sum Equals K | Medium | Arrays / Hash Map | [py](medium/560_subarray_sum_equals_k.py) |
 | 564 | Find the Closest Palindrome | Hard | Math / Strings | [py](hard/564_find_the_closest_palindrome.py) |
 | 704 | Binary Search | Easy | Arrays / Binary Search | [py](easy/704_binary_search.py) |
@@ -198,6 +200,8 @@ leetcode/
 │   ├── 303_range_sum_query_immutable.py
 │   ├── 326_power_of_three.py
 │   ├── 338_counting_bits.py
+│   ├── 342_power_of_four.py
+│   ├── 344_reverse_string.py
 │   ├── 704_binary_search.py
 │   ├── 744_find_smallest_letter.py
 │   ├── 746_min_cost_climbing_stairs.py
