@@ -3,9 +3,9 @@
 Solutions in Python. Adding one problem per day.  
 For problems with multiple solutions, the file contains both the first attempt and the optimized version.
 
-![Solved](https://img.shields.io/badge/Solved-120-blue)
-![Easy](https://img.shields.io/badge/Easy-82-green)
-![Medium](https://img.shields.io/badge/Medium-36-orange)
+![Solved](https://img.shields.io/badge/Solved-122-blue)
+![Easy](https://img.shields.io/badge/Easy-83-green)
+![Medium](https://img.shields.io/badge/Medium-37-orange)
 ![Hard](https://img.shields.io/badge/Hard-2-red)
 
 ## Progress
@@ -50,6 +50,7 @@ For problems with multiple solutions, the file contains both the first attempt a
 | 46 | Permutations | Medium | Arrays / Backtracking | [py](medium/046_permutations.py) |
 | 47 | Permutations II | Medium | Arrays / Backtracking | [py](medium/047_permutations_ii.py) |
 | 48 | Rotate Image | Medium | Arrays / Matrix | [py](medium/048_rotate_image.py) |
+| 49 | Group Anagrams | Medium | Arrays / Hash Map / Strings | [py](medium/049_group_anagrams.py) |
 | 53 | Maximum Subarray | Medium | Arrays / Dynamic Programming | [py](medium/053_maximum_subarray.py) |
 | 58 | Length of Last Word | Easy | Strings | [py](easy/058_length_of_last_word.py) |
 | 66 | Plus One | Easy | Arrays | [py](easy/066_plus_one.py) |
@@ -117,6 +118,7 @@ For problems with multiple solutions, the file contains both the first attempt a
 | 338 | Counting Bits | Easy | Dynamic Programming / Bit Manipulation | [py](easy/338_counting_bits.py) |
 | 342 | Power of Four | Easy | Math / Bit Manipulation | [py](easy/342_power_of_four.py) |
 | 344 | Reverse String | Easy | Strings / Two Pointers | [py](easy/344_reverse_string.py) |
+| 345 | Reverse Vowels of a String | Easy | Strings / Two Pointers | [py](easy/345_reverse_vowels_of_a_string.py) |
 | 560 | Subarray Sum Equals K | Medium | Arrays / Hash Map | [py](medium/560_subarray_sum_equals_k.py) |
 | 564 | Find the Closest Palindrome | Hard | Math / Strings | [py](hard/564_find_the_closest_palindrome.py) |
 | 704 | Binary Search | Easy | Arrays / Binary Search | [py](easy/704_binary_search.py) |
@@ -202,6 +204,7 @@ leetcode/
 │   ├── 338_counting_bits.py
 │   ├── 342_power_of_four.py
 │   ├── 344_reverse_string.py
+│   ├── 345_reverse_vowels_of_a_string.py
 │   ├── 704_binary_search.py
 │   ├── 744_find_smallest_letter.py
 │   ├── 746_min_cost_climbing_stairs.py
@@ -235,6 +238,7 @@ leetcode/
 │   ├── 046_permutations.py
 │   ├── 047_permutations_ii.py
 │   ├── 048_rotate_image.py
+│   ├── 049_group_anagrams.py
 │   ├── 053_maximum_subarray.py
 │   ├── 122_best_time_to_buy_and_sell_stock_ii.py
 │   ├── 146_lru_cache.py
