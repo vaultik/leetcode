@@ -3,8 +3,8 @@
 Solutions in Python. Adding one problem per day.  
 For problems with multiple solutions, the file contains both the first attempt and the optimized version.
 
-![Solved](https://img.shields.io/badge/Solved-122-blue)
-![Easy](https://img.shields.io/badge/Easy-83-green)
+![Solved](https://img.shields.io/badge/Solved-124-blue)
+![Easy](https://img.shields.io/badge/Easy-85-green)
 ![Medium](https://img.shields.io/badge/Medium-37-orange)
 ![Hard](https://img.shields.io/badge/Hard-2-red)
 
@@ -119,6 +119,8 @@ For problems with multiple solutions, the file contains both the first attempt a
 | 342 | Power of Four | Easy | Math / Bit Manipulation | [py](easy/342_power_of_four.py) |
 | 344 | Reverse String | Easy | Strings / Two Pointers | [py](easy/344_reverse_string.py) |
 | 345 | Reverse Vowels of a String | Easy | Strings / Two Pointers | [py](easy/345_reverse_vowels_of_a_string.py) |
+| 349 | Intersection of Two Arrays | Easy | Arrays / Hash Set | [py](easy/349_intersection_of_two_arrays.py) |
+| 350 | Intersection of Two Arrays II | Easy | Arrays / Hash Map | [py](easy/350_intersection_of_two_arrays_ii.py) |
 | 560 | Subarray Sum Equals K | Medium | Arrays / Hash Map | [py](medium/560_subarray_sum_equals_k.py) |
 | 564 | Find the Closest Palindrome | Hard | Math / Strings | [py](hard/564_find_the_closest_palindrome.py) |
 | 704 | Binary Search | Easy | Arrays / Binary Search | [py](easy/704_binary_search.py) |
@@ -205,6 +207,8 @@ leetcode/
 │   ├── 342_power_of_four.py
 │   ├── 344_reverse_string.py
 │   ├── 345_reverse_vowels_of_a_string.py
+│   ├── 349_intersection_of_two_arrays.py
+│   ├── 350_intersection_of_two_arrays_ii.py
 │   ├── 704_binary_search.py
 │   ├── 744_find_smallest_letter.py
 │   ├── 746_min_cost_climbing_stairs.py
