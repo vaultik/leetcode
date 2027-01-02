@@ -3,9 +3,9 @@
 Solutions in Python. Adding one problem per day.  
 For problems with multiple solutions, the file contains both the first attempt and the optimized version.
 
-![Solved](https://img.shields.io/badge/Solved-127-blue)
-![Easy](https://img.shields.io/badge/Easy-86-green)
-![Medium](https://img.shields.io/badge/Medium-39-orange)
+![Solved](https://img.shields.io/badge/Solved-131-blue)
+![Easy](https://img.shields.io/badge/Easy-89-green)
+![Medium](https://img.shields.io/badge/Medium-40-orange)
 ![Hard](https://img.shields.io/badge/Hard-2-red)
 
 ## Progress
@@ -54,6 +54,7 @@ For problems with multiple solutions, the file contains both the first attempt a
 | 50 | Pow(x, n) | Medium | Math / Recursion | [py](medium/050_pow_x_n.py) |
 | 53 | Maximum Subarray | Medium | Arrays / Dynamic Programming | [py](medium/053_maximum_subarray.py) |
 | 54 | Spiral Matrix | Medium | Arrays / Matrix | [py](medium/054_spiral_matrix.py) |
+| 55 | Jump Game | Medium | Arrays / Greedy | [py](medium/055_jump_game.py) |
 | 58 | Length of Last Word | Easy | Strings | [py](easy/058_length_of_last_word.py) |
 | 66 | Plus One | Easy | Arrays | [py](easy/066_plus_one.py) |
 | 67 | Add Binary | Easy | Strings / Math | [py](easy/067_add_binary.py) |
@@ -124,6 +125,9 @@ For problems with multiple solutions, the file contains both the first attempt a
 | 349 | Intersection of Two Arrays | Easy | Arrays / Hash Set | [py](easy/349_intersection_of_two_arrays.py) |
 | 350 | Intersection of Two Arrays II | Easy | Arrays / Hash Map | [py](easy/350_intersection_of_two_arrays_ii.py) |
 | 367 | Valid Perfect Square | Easy | Math / Binary Search | [py](easy/367_valid_perfect_square.py) |
+| 374 | Guess Number Higher or Lower | Easy | Binary Search / Interactive | [py](easy/374_guess_number_higher_or_lower.py) |
+| 383 | Ransom Note | Easy | Strings / Hash Map | [py](easy/383_ransom_note.py) |
+| 387 | First Unique Character in a String | Easy | Strings / Hash Map | [py](easy/387_first_unique_character_in_a_string.py) |
 | 560 | Subarray Sum Equals K | Medium | Arrays / Hash Map | [py](medium/560_subarray_sum_equals_k.py) |
 | 564 | Find the Closest Palindrome | Hard | Math / Strings | [py](hard/564_find_the_closest_palindrome.py) |
 | 704 | Binary Search | Easy | Arrays / Binary Search | [py](easy/704_binary_search.py) |
@@ -213,6 +217,9 @@ leetcode/
 │   ├── 349_intersection_of_two_arrays.py
 │   ├── 350_intersection_of_two_arrays_ii.py
 │   ├── 367_valid_perfect_square.py
+│   ├── 374_guess_number_higher_or_lower.py
+│   ├── 383_ransom_note.py
+│   ├── 387_first_unique_character_in_a_string.py
 │   ├── 704_binary_search.py
 │   ├── 744_find_smallest_letter.py
 │   ├── 746_min_cost_climbing_stairs.py
@@ -250,6 +257,7 @@ leetcode/
 │   ├── 050_pow_x_n.py
 │   ├── 053_maximum_subarray.py
 │   ├── 054_spiral_matrix.py
+│   ├── 055_jump_game.py
 │   ├── 122_best_time_to_buy_and_sell_stock_ii.py
 │   ├── 146_lru_cache.py
 │   ├── 560_subarray_sum_equals_k.py
